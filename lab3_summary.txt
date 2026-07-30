@@ -1,0 +1,22 @@
+Flutter environment audit:
+- Verified Flutter via 'flutter --version': Flutter 3.44.6 • channel stable.
+- The verbose doctor output was captured from the installed Flutter binary; one extra detail beyond standard doctor output is the exact framework/engine/tool versions and revision hashes.
+- Created a Flutter project named lab3_flutter.
+- Updated lib/main.dart to display 'Hello from GitHub Copilot'.
+- Ran the app on a local web server at http://localhost:8080 and verified the updated text in the browser.
+
+Flutter explanation:
+- lib/main.dart contains the app entry point and the widget tree for the demo application.
+- MyApp is the root StatelessWidget that defines the MaterialApp and theme.
+- MyHomePage is a StatefulWidget that manages the counter state via _MyHomePageState.
+- The FloatingActionButton calls _incrementCounter, which uses setState to rebuild the UI and update the displayed counter.
+
+MySQL verification:
+- Started a local MySQL 8.4.9 server successfully.
+- Created database lab3_db and table products with the requested columns and constraints.
+- Inserted six sample products across multiple categories.
+- Ran the three requested SELECT queries successfully.
+
+MySQL explanation:
+- DECIMAL(10,2) stores fixed-point numbers with up to 10 total digits and 2 digits after the decimal point, which makes it appropriate for currency values because it avoids rounding errors common with floating-point types.
+- NOT NULL prevents a column from storing NULL values, ensuring the field must contain a real value.
